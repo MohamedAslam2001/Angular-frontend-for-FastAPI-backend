@@ -1,0 +1,11 @@
+<app-login *ngIf="!isLoggedIn()"></app-login>
+
+<div *ngIf="isLoggedIn()">
+  <div class="header">
+    <span>Welcome back, <strong>{{ getUsername() }}</strong></span>
+    <br>
+    <button (click)="logout()">Logout</button>
+  </div>
+
+  <app-product></app-product>
+</div>
